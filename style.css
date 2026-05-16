@@ -1,0 +1,159 @@
+* {
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    background-color: #F6F0EB;
+    font-family: 'Poppins';
+    margin: 0;
+}
+
+header {
+    background-color: #fff;
+    padding: 30px 32px;
+
+}
+
+.header-content {
+    max-width: 1000px;
+    display: flex;
+    align-items: center;
+    justify-content: space-around;
+    margin: 0 auto;
+}
+
+nav a {
+    font-weight: 700;
+    font-size: 20px;
+    color: rgb(105, 3, 3);
+}
+
+nav a+a {
+    margin-left: 40px;
+}
+
+a {
+    text-decoration-line: none;
+    color: inherit;
+}
+
+.logo {
+    width: 100px;
+}
+
+img {
+    width: 100%;
+}
+
+main {
+    padding: 0 20px;
+}
+
+.imageSection {
+    margin-top: 100px;
+}
+
+.imageContainer {
+    max-width: 1000px;
+    margin: 0 auto;
+}
+
+.imageSection p {
+    color: rgb(105, 3, 3);
+    text-align: center;
+    font-size: 25px;
+    font-weight: 500;
+}
+
+.section {
+    margin-top: 80px;
+}
+
+.section .imageContainer {
+    max-width: 900px;
+}
+
+.section h2 {
+    text-align: center;
+    font-size: 20px;
+    color: rgb(105, 3, 3);
+}
+
+.go_to_top {
+    text-align: right;
+    max-width: 900px;
+    margin: 0 auto;
+    font-size: 15px;
+    color: rgb(105, 3, 3);
+}
+
+.go_to_top a {
+    text-decoration-line: underline;
+}
+
+.footerText {
+    text-align: center;
+    color: rgb(94, 92, 92);
+    margin-top: 40px;
+}
+
+.close-icon{
+    position: absolute;
+    top: 6px;
+    right: 16px;
+    cursor: pointer;
+    display: none;
+}
+
+#metaMenu{
+  font-size: 19px;
+  background-color: white;
+  padding: 20px;
+  border-radius: 0 0 0 70%;
+  display: none;
+}
+
+@media(max-width: 1100px) {
+    nav a{
+        font-size: 15px;
+    }
+}
+
+@media(max-width: 768px) {
+    header{
+        background-color: #f6f0eba7;
+        position: sticky;
+        top: 0;
+    }
+    nav {
+        position: absolute;
+        background-color: #f6f0eb8c;
+        backdrop-filter: blur(8px);
+        display: flex;
+        flex-direction: column;
+        right: 24px;
+        top: 28px;
+        padding: 24px;
+        /* display: none; */
+    }
+
+    nav a+a{
+        margin: 0;
+        top: 0;
+        margin-top: 10px;
+    }
+    
+    .imageSection {
+        margin-top: 0;
+    }
+    .close-icon{
+        display: block;
+    }
+    #metaMenu{
+        display: block;
+    }
+}
